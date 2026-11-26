@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+booking_data.json
+.env
+.venv/
+venv/
+*.log
+_*.py
+_*.txt
+_*.json
+_*.out
+_*.err
